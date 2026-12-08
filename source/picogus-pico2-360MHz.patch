@@ -1,0 +1,14 @@
+--- a/sw/system/overclock.h
++++ b/sw/system/overclock.h
+@@ -40,9 +40,9 @@
+         busy_wait_us_32(10000);  // 10ms for voltage to settle
+     }
+ 
+-    if (RP2_CLOCK_SPEED == 370000 || RP2_CLOCK_SPEED == 350000) {
++    if (RP2_CLOCK_SPEED == 350000 || RP2_CLOCK_SPEED == 360000 || RP2_CLOCK_SPEED == 370000) {
+         // The SDK clock search uses the default reference divider of 1.
+-        // 350/370MHz need REFDIV=2: VCO=1050/1110MHz, postdivider=3.
++        // Use REFDIV=2 for 350/360/370MHz: VCO=1050/1080/1110MHz, postdivider=3.
+         // Execute from RAM and keep clk_sys on PLL_USB while changing PLL_SYS.
+         clock_configure_undivided(clk_sys,
+                         CLOCKS_CLK_SYS_CTRL_SRC_VALUE_CLKSRC_CLK_SYS_AUX,
