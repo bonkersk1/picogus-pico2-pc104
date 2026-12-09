@@ -6,6 +6,8 @@ The project started after suspected timing issues on a PC/104 ISA test system. S
 
 ## Hardware and firmware
 
+The LiPPERT test system uses the compact PC/104 PicoGUS board designed by **masteries**. [Board description and photos by masteries on AmiBay](https://www.amibay.com/threads/picogus-suitable-for-pc-104-standard-isa-and-low-profile-isa-new-batch-rev-1-1-2.2452578/).
+
 - Test host: LiPPERT Cool LiteRunner 2, board marking S-104 CLR-K802-000. [Board technical manual, external mirror](https://manualzz.com/doc/html/37187184/lippert-cool-literunner-2-pc-104-cpu-board-technical-manual). [Private testbench project, access required](https://github.com/bonkersk1/diagnosekoffer).
 - [PicoGUS upstream hardware and schematics](https://github.com/polpo/picogus/tree/v4.2.0/hw), [upstream DOS initialization utility](https://github.com/polpo/picogus/tree/v4.2.0/pgusinit), [Raspberry Pi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/).
 - Test configuration: GUS I/O base 0x240, IRQ 5, DMA 1.
