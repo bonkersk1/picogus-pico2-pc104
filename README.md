@@ -8,7 +8,7 @@ The project started after suspected timing issues on a PC/104 ISA test system. S
 
 The compact PC/104 PicoGUS board used in the LiPPERT test system was designed and sold by masteries. [Sales listing by masteries on AmiBay](https://www.amibay.com/threads/picogus-suitable-for-pc-104-standard-isa-and-low-profile-isa-new-batch-rev-1-1-2.2452578/).
 
-- Test host: LiPPERT Cool LiteRunner 2, board marking S-104 CLR-K802-000. [Board technical manual, external mirror](https://manualzz.com/doc/html/37187184/lippert-cool-literunner-2-pc-104-cpu-board-technical-manual). [Private testbench project, access required](https://github.com/bonkersk1/diagnosekoffer).
+- Test host: LiPPERT Cool LiteRunner 2, board marking S-104 CLR-K802-000. [Board technical manual, external mirror](https://manualzz.com/doc/html/37187184/lippert-cool-literunner-2-pc-104-cpu-board-technical-manual).
 - [PicoGUS upstream hardware and schematics](https://github.com/polpo/picogus/tree/v4.2.0/hw), [upstream DOS initialization utility](https://github.com/polpo/picogus/tree/v4.2.0/pgusinit), [Raspberry Pi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/).
 - Test configuration: GUS I/O base 0x240, IRQ 5, DMA 1.
 - [350 MHz firmware for Pico 2](firmware/PicoGUS-4.2.0-Pico2-350MHz.uf2) and [matching firmware source archive](source/picogus-pico2-350MHz-source.tar.xz). The archive includes sw/, common/, pgusinit/, the populated firmware dependencies, upstream README and archived build notes. The timer-lock experiment is excluded from this build.
